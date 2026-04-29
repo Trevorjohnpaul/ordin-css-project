@@ -1,0 +1,28 @@
+/* styles.css Styles */
+.main {
+   background-color: white;
+   display: flex;
+   flex-direction: row;
+  
+   
+}
+/* Grouped selectors for .black and .yellow classes styles */
+.black,
+.yellow {
+    padding: 8px;
+    font-size: 28px;
+    border-radius: 5px; 
+    font-family: Helvetica,'Times New Roman', Times, serif;
+}   
+/* Grouped selectors for .black button and .yellow  button classes styles */
+.black button{
+     background-color: black;
+     padding: 10px;
+     color: white;
+    
+}
+.yellow button{
+    background-color: yellow;
+    padding: 10px;
+    color: black;
+}
