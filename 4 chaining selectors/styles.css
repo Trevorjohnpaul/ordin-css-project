@@ -1,0 +1,11 @@
+/* styles.css */
+/* Style to make the images all have the same width  */
+.avatar.proportioned {
+    width: 300px;
+  
+}
+/* Style to make the distorted pic really distorted by affecting the height */
+.avatar.distorted{
+    width: 200px;
+    height: 400px;
+}
