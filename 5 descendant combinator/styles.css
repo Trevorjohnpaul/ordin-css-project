@@ -1,0 +1,11 @@
+/* styles.css */
+
+/* this are the descendant combinator styles */
+.ancestor .descendant{
+    background-color: yellow;
+    color: red;
+    font-size: 20px;
+    margin: 10px;
+    margin-left: 5px;
+    text-align: center;
+}
